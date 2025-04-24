@@ -2,7 +2,7 @@ Arduino komplekti dokumentatsioon
 
 
 1.USB-kaabel - Kasutatakse Arduino Uno ühendamiseks.
-![](https://mail.google.com/mail/u/0?ui=2&ik=5eff01b6e5&attid=0.6&permmsgid=msg-f:1830280849165810689&th=196676bc2dba7c01&view=fimg&fur=ip&permmsgid=msg-f:1830280849165810689&sz=s0-l75-ft&attbid=ANGjdJ-2VcHOG1vPgYwIk5iORJf-vg-lM_Q4nUAnodY42CnQimZKLJlpiEMk6_QbP3ZRh84U_6rjUFjDr7OyI3WBwIJBXBZOjgb607gsQzv3hdCRJyIWfe0lWUyY0RE&disp=emb&realattid=1966769150265e57ba51&zw)
+
 
 2.Katseplaat - Plaat, kuhu peale saab lisada komponente ilma jooteta.
 
