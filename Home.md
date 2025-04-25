@@ -70,3 +70,5 @@ Arduino komplekti dokumentatsioon
 
 20.RGB(Red,Green,Blue) LED - Suudab toota mitut eri värvi 
 
+![Kuvatõmmis 2025-04-25 091650 (1)](https://github.com/user-attachments/assets/88d606a9-659e-4d02-a602-2a2e3e23a7ec)
+
