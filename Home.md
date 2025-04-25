@@ -29,6 +29,7 @@ Arduino komplekti dokumentatsioon
 
 8.Kaldandur - Nurkade või kalde mõõtmiseks
 
+![Kuvatõmmis 2025-04-25 091642](https://github.com/user-attachments/assets/f2e261ff-57a7-4377-a7a9-5fcb166b594d)
 
 9.Tähtnumbriline LCD - Kuvab teksti
 
@@ -40,9 +41,11 @@ Arduino komplekti dokumentatsioon
 
 11.Väike alalisvoolumootor - Kasutab mehaanilise jõu tekitamiseks alalisvoolu.
 
+![Kuvatõmmis 2025-04-25 091450](https://github.com/user-attachments/assets/cce88201-c918-4d14-92b3-631d7b6bb834)
 
 12.Väike servomootor - Võimaldab mehaanilises süsteemis täpselt juhtida nurk- või lineaarasendit, kiirust ja kiirendust
 
+![Kuvatõmmis 2025-04-25 091622](https://github.com/user-attachments/assets/941eb83e-df58-4cc5-ad5e-fd215a5faf48)
 
 13.Piezo kapsel - Kasutatakse et tajuda väga pisikesi rõhumuutusi
 
