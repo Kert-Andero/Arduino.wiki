@@ -57,12 +57,15 @@ Arduino komplekti dokumentatsioon
 
 16.MOSFET-transistor - Kasutatakse kiiruse või valgustaseme juhtimiseks.
 
+![Kuvatõmmis 2025-04-25 091536](https://github.com/user-attachments/assets/e6b0e795-ba97-4bb2-900e-74b571d2de85)
 
 17.Kondensaatorid - kasutatakse energia salvestamiseks
 
+![Kuvatõmmis 2025-04-25 091545](https://github.com/user-attachments/assets/32ed60c7-81e3-49a2-ac3a-dafe83bb2d08)
 
 18.Dioodid - Signaali piirajad ja pingeregulaatorid
 
+![Kuvatõmmis 2025-04-25 091552](https://github.com/user-attachments/assets/93f78c2e-4333-4000-8808-3b783daaf078)
 
 19.Takistid - Kasutatakse vooluvähendamiseks.
 
