@@ -49,9 +49,11 @@ Arduino komplekti dokumentatsioon
 
 14.H-silla mootorijuht - Aitab mootori pöörlemist juhtida.
 
+![Kuvatõmmis 2025-04-25 091516](https://github.com/user-attachments/assets/15cfc5f3-b42a-4b9d-ac86-c016f280bb88)
 
 15.Optoeraldaja - Seda kasutatakse analoog- või digitaalteabe edastamiseks ahelate vahel
 
+![Kuvatõmmis 2025-04-25 091526](https://github.com/user-attachments/assets/5beb8b3a-1095-481d-938d-652d09764fa1)
 
 16.MOSFET-transistor - Kasutatakse kiiruse või valgustaseme juhtimiseks.
 
@@ -64,6 +66,7 @@ Arduino komplekti dokumentatsioon
 
 19.Takistid - Kasutatakse vooluvähendamiseks.
 
+![Kuvatõmmis 2025-04-25 091607](https://github.com/user-attachments/assets/bcccd897-acc1-479e-9211-190ee00d0519)
 
 20.RGB(Red,Green,Blue) LED - Suudab toota mitut eri värvi 
 
