@@ -3,21 +3,26 @@ Arduino komplekti dokumentatsioon
 
 1.USB-kaabel - Kasutatakse Arduino Uno ühendamiseks.
 
+![Kuvatõmmis 2025-04-25 091415 (2)](https://github.com/user-attachments/assets/f420e14f-fbf2-487c-a986-d5594678e478)
 
 2.Katseplaat - Plaat, kuhu peale saab lisada komponente ilma jooteta.
 
+![Kuvatõmmis 2025-04-25 091401 (1)](https://github.com/user-attachments/assets/75d5b888-e91a-4caf-b3e0-3eb4ad10915a)
 
 3.Juhtmed - Saab ühendada asju
 
+![Kuvatõmmis 2025-04-25 091441 (1)](https://github.com/user-attachments/assets/9d4adce4-1159-4fec-b613-b314afc0e83c)
 
 4.Patarei klamber - Aku kinnituspistik
 
+![Kuvatõmmis 2025-04-25 091433 (1)](https://github.com/user-attachments/assets/360d3035-4168-4111-a648-e9c80bd206a8)
 
 5.Fototransistor - Tuvastab valgusimpulsse 
 
 
 6.Surunupp -  Sisse- ja välja lülitamiseks
 
+![Kuvatõmmis 2025-04-25 091425 (1)](https://github.com/user-attachments/assets/ad3b0d77-47ac-4a64-8671-7089d5be5cb8)
 
 7.Temperatuuriandurid - Pakub temperatuuri mõõtmist elektrilise signaali kaudu
 
@@ -27,11 +32,11 @@ Arduino komplekti dokumentatsioon
 
 9.Tähtnumbriline LCD - Kuvab teksti
 
-
+![Kuvatõmmis 2025-04-25 091614](https://github.com/user-attachments/assets/f2c4d7b2-01b4-4178-a79d-fdf127c5c5ce)
 
 10.LED - Valgusti 
 
-
+![Kuvatõmmis 2025-04-25 091459 (1)](https://github.com/user-attachments/assets/bbb1d671-b4a8-407b-a520-e92a1f46fae3)
 
 11.Väike alalisvoolumootor - Kasutab mehaanilise jõu tekitamiseks alalisvoolu.
 
