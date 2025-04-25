@@ -19,6 +19,7 @@ Arduino komplekti dokumentatsioon
 
 5.Fototransistor - Tuvastab valgusimpulsse 
 
+![Kuvatõmmis 2025-04-25 091507 (1)](https://github.com/user-attachments/assets/376944b3-66ab-4323-b6f4-8e648c3a0ce1)
 
 6.Surunupp -  Sisse- ja välja lülitamiseks
 
@@ -26,6 +27,7 @@ Arduino komplekti dokumentatsioon
 
 7.Temperatuuriandurid - Pakub temperatuuri mõõtmist elektrilise signaali kaudu
 
+![Kuvatõmmis 2025-04-25 091351](https://github.com/user-attachments/assets/03e235ab-f953-4cbb-88f1-7c9e4eaf3f0d)
 
 8.Kaldandur - Nurkade või kalde mõõtmiseks
 
