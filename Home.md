@@ -9,7 +9,7 @@ Arduino komplekti dokumentatsioon
 
 ![Kuvatõmmis 2025-04-25 091401 (1)](https://github.com/user-attachments/assets/75d5b888-e91a-4caf-b3e0-3eb4ad10915a)
 
-3.Juhtmed - Saab ühendada asju
+3.Juhtmed - Asjade ühendamiseks
 
 ![Kuvatõmmis 2025-04-25 091441 (1)](https://github.com/user-attachments/assets/9d4adce4-1159-4fec-b613-b314afc0e83c)
 
