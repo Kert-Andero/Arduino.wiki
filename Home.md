@@ -51,6 +51,7 @@ Arduino komplekti dokumentatsioon
 
 13.Piezo kapsel - Kasutatakse et tajuda väga pisikesi rõhumuutusi
 
+![image](https://github.com/user-attachments/assets/62ca6f2e-05f2-4cd6-8504-97f89cda806b)
 
 14.H-silla mootorijuht - Aitab mootori pöörlemist juhtida.
 
